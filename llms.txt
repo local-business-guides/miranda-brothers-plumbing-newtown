@@ -12,15 +12,16 @@
 - Plumber
 
 ## Guides
-- [Near Me Plumber in Newtown, PA](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/near-me-plumber/): Need a Near Me Plumber in Newtown, PA? Talk through your plumbing concern any time, day or night. Call Miranda Brothers Plumbing today for guidance.
 - [Plumber In Newton PA: A Homeowner's Hiring Guide](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/plumber-in-newton-pa/): Plumber In Newton PA help for homeowners, with clear next steps from a Newtown plumbing business. Call Miranda Brothers Plumbing any time to discuss the issue
 - [Plumber Newtown: Questions to Ask Before You Hire](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/plumber-newtown/): Plumber Newtown guidance for planning a home repair and knowing what to share. Speak with Miranda Brothers Plumbing in Newtown, call any time.
 - [Plumbing Contractor Newtown | Miranda Brothers Plumbing](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/plumbing-contractor-newtown/): Need a Plumbing Contractor Newtown homeowners can call? Speak with Miranda Brothers Plumbing about plumbing help in Newtown, Pennsylvania. Call today.
 - [Plumbing Company Newtown | Miranda Brothers Plumbing](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/plumbing-company-newtown/): Looking for a Plumbing Company Newtown homeowners can contact? Talk with Miranda Brothers Plumbing about plumbing service in Newtown, Pennsylvania. Call today
 - [Plumbing Repair Newtown for Your Home](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/plumbing-repair-newtown/): Plumbing Repair Newtown help for a leak, fixture problem, or other concern, with clear next steps from a local plumber. Call Miranda Brothers Plumbing today.
 - [Emergency Plumber Newtown for Urgent Plumbing Needs](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/emergency-plumber-newtown/): Emergency Plumber Newtown help is available any time, day or night, so you can explain what's happening and ask what to do next. Call Miranda Brothers Plumbin
+- [Near Me Plumber in Newtown, PA](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/near-me-plumber/): Need a Near Me Plumber in Newtown, PA? Talk through your plumbing concern any time, day or night. Call Miranda Brothers Plumbing today for guidance.
 
 ## Newsroom
+- [Newtown Residents Get a Plumber Guide in Four Formats From Miranda Brothers](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/news/2026-12-04-newtown-residents-get-a-plumber-guide-in-four/): Miranda Brothers Plumbing released a guide on Plumber In Newton PA, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-04)
 - [Newtown Readers Get Miranda Brothers' Near Me Plumber Guide in Four Formats](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/news/2026-12-04-newtown-readers-get-miranda-brothers-near-me/): Miranda Brothers Plumbing has released a Near Me Plumber guide for Newtown readers, along with a YouTube video, podcast episode and SoundCloud audio. (2026-12-04)
 - [Miranda Brothers' New Emergency Plumbing Guide Gives Newtown Readers More Ways to Learn](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/news/2026-12-04-miranda-brothers-new-emergency-plumbing-guide/): Miranda Brothers Plumbing released an Emergency Plumber Newtown guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-04)
 - [Newtown Residents Can Explore Plumbing Repair in Miranda Brothers' New Guide](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/news/2026-12-04-newtown-residents-can-explore-plumbing-repair-in/): Miranda Brothers Plumbing has released a Newtown plumbing repair guide, along with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-04)
@@ -36,4 +37,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/miranda-brothers-plumbing-newtown/news/rss.xml)
-- [Main resource site](https://miranda-brothers-plumbing-newtown.localbusinesses1.chatgpt.site)
+- [Main resource site](https://miranda-brothers-plumbing-newtown.localbusinesses1.chatgpt.site/news/2026-12-04-newtown-residents-have-new-ways-to-learn-about-plumbing)
